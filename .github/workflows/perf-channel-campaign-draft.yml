@@ -1,0 +1,31 @@
+name: Performance internal channel campaign drafts
+on:
+  pull_request:
+    paths:
+      - 'src/Domain/Commercial/F423ChannelCampaignDraft.php'
+      - 'src/Domain/Commercial/F423ChannelDiagnosticPlan.php'
+      - 'tests/f423_channel_campaign_draft_test.php'
+      - '.github/workflows/perf-channel-campaign-draft.yml'
+permissions:
+  contents: read
+jobs:
+  channel-drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.3', '8.4']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Validate approved briefing and independent internal drafts
+        run: |
+          php -l src/Domain/Commercial/F423ChannelCampaignDraft.php
+          php -d error_reporting=E_ALL tests/f423_channel_campaign_draft_test.php
