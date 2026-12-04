@@ -1,0 +1,29 @@
+name: Performance independent channel plans
+on:
+  pull_request:
+    paths:
+      - 'src/Domain/Commercial/F423ChannelDiagnosticPlan.php'
+      - 'tests/f423_channel_diagnostic_plan_test.php'
+      - '.github/workflows/perf-channel-diagnostic-plan.yml'
+permissions:
+  contents: read
+jobs:
+  channel-plans:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        php: ['8.3', '8.4']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Validate per-channel generation and immutable decision binding
+        run: |
+          php -l src/Domain/Commercial/F423ChannelDiagnosticPlan.php
+          php -d error_reporting=E_ALL tests/f423_channel_diagnostic_plan_test.php
