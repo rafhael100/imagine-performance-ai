@@ -4,6 +4,12 @@ Repositório dedicado ao **planejamento funcional, arquitetura, governança, dec
 
 > **Estado:** planejamento em andamento; aprovações funcionais não equivalem a homologação técnica nem autorizam programação, operação real, anúncios, contratação de fornecedores ou gastos.
 
+## Definição comercial atual — 23/12/2026
+
+[Pacotes aprovados e guia de implementação para o Work](docs/performance-ai/PERF-COM-2026-12-23-PACOTES-APROVADOS-GUIA-WORK.md): Básico, Ampliado e Avançado para Meta e Google; cinco limites por pacote; pisos de R$ 190/R$ 380/R$ 570 ou 20% da mídia, o que for maior; ativação única de R$ 490 por plataforma. Estrutura aprovada para orientar implementação futura, sem migração automática de contratos ou comprovação de homologação.
+
+O guia distingue a **estrutura aprovada** da **recomendação nova de revisão de desempenho sem consumo de pedidos**, ainda sem aceite específico. Produção, novos canais e demais condições expressamente abertas preservam suas pendências. As seções e documentos anteriores devem ser lidos com suas datas.
+
 ## Documentação
 
 - [Visão geral do planejamento](docs/PERFORMANCE-AI-PLANEJAMENTO.md)
