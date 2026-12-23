@@ -1,0 +1,3043 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-23",
+  "produto": "Imagine Performance",
+  "estado": "documentado_para_implementacao",
+  "idioma": "pt-BR",
+  "resumo": "Repertório inicial de 120 cenários com contexto, enquadramento, contagem e próxima ação. Não representa cobertura exaustiva, classificador implantado ou autorização automática para cobrança.",
+  "decisoes": {
+    "pacotes": "Estrutura aprovada pelo titular nesta conversa.",
+    "revisao_desempenho": "Aceite contextual do titular ao responder 'ok' e pedir o repertório; consumo zero na gestão atual.",
+    "oportunidades": "Aba solicitada durante a construção da base; especificação funcional, ainda sem homologação técnica.",
+    "novas_extensoes": "Enquadramentos dependentes de contrato e propostas operacionais identificadas não criam preços ou direitos novos."
+  },
+  "regras": [
+    {
+      "id": "REG-01",
+      "titulo": "Contrato e identidade",
+      "regra": "Identificar empresa, ator autorizado, contrato/versão, plataforma e oferta. Exceções contratuais válidas prevalecem sobre exemplos. Conflito suspende o débito e a ação afetada."
+    },
+    {
+      "id": "REG-02",
+      "titulo": "Intenções separadas",
+      "regra": "Classificar intenções e itens, não quantidade de mensagens. Separar revisão, controle, mudança comercial, produção e escopo em itens vinculados; preservar ações independentes já autorizadas."
+    },
+    {
+      "id": "REG-03",
+      "titulo": "Revisão e otimização incluídas",
+      "regra": "Analisar desempenho, explicar resultados e ajustar a execução para a finalidade comercial já contratada consome zero pedidos; aceitação de recomendação técnica da Imagine não muda essa natureza."
+    },
+    {
+      "id": "REG-04",
+      "titulo": "Correção da Imagine",
+      "regra": "Diagnóstico é incluído; erro confirmado sob responsabilidade da Imagine é corrigido sem pedidos comerciais ou nova produção. Alegação de erro exige evidência, sem débito enquanto se esclarece."
+    },
+    {
+      "id": "REG-05",
+      "titulo": "Alteração comercial",
+      "regra": "Uma mudança comercial independente corresponde a uma oferta e a uma plataforma afetada. Informar escopo e consumo antes; debitar somente conforme contrato, aceite e início da execução. Facebook e Instagram contam juntos em Meta."
+    },
+    {
+      "id": "REG-06",
+      "titulo": "Produção separada",
+      "regra": "Criação, adaptação e revisão de artes/vídeos seguem contrato de produção. Reuso compatível não recria cobrança. Nova peça não vira automaticamente um pedido comercial; separar mudança comercial independente quando existir."
+    },
+    {
+      "id": "REG-07",
+      "titulo": "Capacidade e serviços adicionais",
+      "regra": "Avaliar todos os limites simultâneos e a franquia mensal. Novo canal, conta, modalidade especial, página ou capacidade adicional exigem escopo; não gerar upgrade, preço ou nova ativação automaticamente."
+    },
+    {
+      "id": "REG-08",
+      "titulo": "Controle de veiculação",
+      "regra": "Pausa, redução e revogação não dependem do saldo comercial. Verificar identidade, objeto e autorização; confirmar estado na plataforma. Enviar comando não comprova que a veiculação parou."
+    },
+    {
+      "id": "REG-09",
+      "titulo": "Orçamento autorizado",
+      "regra": "Aumento de teto e redistribuição de limites entre plataformas exigem valores, conta, moeda, período e limites claros; informar impacto estimado na gestão. O tratamento dessas mudanças exclusivamente orçamentárias como zero pedidos é extensão operacional proposta, dependente de adoção da política e autorização contratual. Redistribuição técnica já coberta pelo contrato, dentro da mesma plataforma e sem alterar limites autorizados, permanece otimização incluída (REG-03)."
+    },
+    {
+      "id": "REG-10",
+      "titulo": "Atendimento administrativo e técnico",
+      "regra": "Atendimento, diagnóstico, esclarecimento de cobrança e processamento de solicitações não consomem pedidos comerciais. Execução de serviço técnico, exportação especial, efeitos financeiros e estornos dependem do contrato e regras próprias."
+    },
+    {
+      "id": "REG-11",
+      "titulo": "Dúvidas e casos novos",
+      "regra": "Sem contexto ou regra suficiente, registrar enquadramento pendente e nenhum consumo; não prometer gratuidade de um escopo desconhecido. Perguntar objetivamente e prosseguir quando houver regra aplicável."
+    },
+    {
+      "id": "REG-12",
+      "titulo": "Duplicação e continuidade",
+      "regra": "Mesmo item/plataforma não debita novamente por mensagem, canal de contato, tentativa, reabertura ou virada de mês. Cancelamento antes de iniciar não consome; exceções posteriores seguem contrato."
+    },
+    {
+      "id": "REG-13",
+      "titulo": "Aprovação específica",
+      "regra": "Aceite precisa de ator autorizado, versão, itens, destino, escopo e limites claros. Mudança material exige nova decisão; aprovação de peça ou criação não implica automaticamente publicação, compra ou aumento de mídia."
+    },
+    {
+      "id": "REG-14",
+      "titulo": "Proteção de dados",
+      "regra": "Casos reais permanecem privados e separados por cliente. O repositório contém exemplos fictícios/generalizados. Não compartilhar conversas, públicos, credenciais, dados pessoais ou métricas identificáveis entre clientes."
+    },
+    {
+      "id": "REG-15",
+      "titulo": "Evolução de exemplos",
+      "regra": "Novas variantes equivalentes podem ser verificadas por agente independente e casos críticos antes de ativação, quando esse fluxo for implementado. Alterações de direitos, preços, limites ou autorizações exigem decisão comercial do titular."
+    },
+    {
+      "id": "REG-16",
+      "titulo": "Oportunidades e evidência",
+      "regra": "Sugestão é uma hipótese contextual, com dados, limitações, ações e impactos. Recusa e adiamento são respeitados; ausência de dados gera pendência. A oportunidade não autoriza execução ou consumo por si só."
+    },
+    {
+      "id": "REG-17",
+      "titulo": "Execução e consumo determinísticos",
+      "regra": "Classificador sugere; serviços de autorização, capacidade, contrato e consumo validam antes de executar. Confiança do modelo não substitui regra/aceite. Registrar eventos idempotentes e reversões de débitos indevidos."
+    },
+    {
+      "id": "REG-18",
+      "titulo": "Pendências comerciais preservadas",
+      "regra": "Não inventar preços de produção, prazos, multas, reembolsos, proporções, acúmulo de franquia ou homologação de novos canais. Usar o contrato aplicável ou abrir definição de escopo/política."
+    }
+  ],
+  "taxonomia": [
+    {
+      "id": "ATD",
+      "nome": "Atendimento, aprovações e continuidade",
+      "consumo": "Sem novo pedido pela mensagem, aprovação ou continuidade.",
+      "regra": "REG-10",
+      "modo": "zero_adicional"
+    },
+    {
+      "id": "REV",
+      "nome": "Revisão de desempenho",
+      "consumo": "Zero pedidos comerciais dentro da gestão contratada.",
+      "regra": "REG-03",
+      "modo": "zero_incluido"
+    },
+    {
+      "id": "OTI",
+      "nome": "Otimização da estratégia atual",
+      "consumo": "Zero pedidos comerciais; respeitar escopo, capacidade e orçamento.",
+      "regra": "REG-03",
+      "modo": "zero_incluido"
+    },
+    {
+      "id": "COR",
+      "nome": "Correção de erro da Imagine",
+      "consumo": "Zero pedidos comerciais e zero nova produção para corrigir o erro.",
+      "regra": "REG-04",
+      "modo": "zero_correcao"
+    },
+    {
+      "id": "COM",
+      "nome": "Alteração comercial",
+      "consumo": "Um pedido por oferta e plataforma afetada, após escopo, aceite e início; verificar contrato e capacidade.",
+      "regra": "REG-05",
+      "modo": "por_oferta_plataforma"
+    },
+    {
+      "id": "PRO",
+      "nome": "Produção e revisão de materiais",
+      "consumo": "Contrato de produção próprio; sem transformar peças em pedidos comerciais automaticamente.",
+      "regra": "REG-06",
+      "modo": "producao_separada"
+    },
+    {
+      "id": "ESC",
+      "nome": "Ampliação ou serviço adicional",
+      "consumo": "Análise sem débito; execução depende de escopo, preço quando aplicável e aceite.",
+      "regra": "REG-07",
+      "modo": "escopo_a_definir"
+    },
+    {
+      "id": "CTL",
+      "nome": "Controle de veiculação e autorizações",
+      "consumo": "Zero para pausa, redução ou revogação; retomada simples depende da política aplicável e autorização.",
+      "regra": "REG-08",
+      "modo": "zero_controle"
+    },
+    {
+      "id": "MID",
+      "nome": "Aumento e redistribuição de mídia",
+      "consumo": "Atendimento sem débito. Zero pedidos por ajuste puramente orçamentário é extensão proposta; exige política adotada e autorização de gasto.",
+      "regra": "REG-09",
+      "modo": "politica_orcamento_pendente"
+    },
+    {
+      "id": "TEC",
+      "nome": "Suporte e diagnóstico técnico",
+      "consumo": "Zero no diagnóstico/atendimento; execução fora do contrato recebe escopo próprio.",
+      "regra": "REG-10",
+      "modo": "zero_diagnostico"
+    },
+    {
+      "id": "ADM",
+      "nome": "Financeiro e contrato",
+      "consumo": "Zero no atendimento. Efeitos financeiros, cancelamento e estorno seguem regras próprias.",
+      "regra": "REG-10",
+      "modo": "zero_atendimento"
+    },
+    {
+      "id": "DAD",
+      "nome": "Dados, acesso e privacidade",
+      "consumo": "Atendimento sem pedido comercial; execução por permissões e contrato, sem compartilhar dados entre clientes.",
+      "regra": "REG-14",
+      "modo": "fluxo_dados"
+    },
+    {
+      "id": "MIX",
+      "nome": "Solicitação com vários itens",
+      "consumo": "Separar intenções e calcular por item; não debitar pela mensagem inteira.",
+      "regra": "REG-02",
+      "modo": "separar_itens"
+    },
+    {
+      "id": "PEN",
+      "nome": "Enquadramento pendente",
+      "consumo": "Nenhum consumo realizado enquanto faltar contexto/regra; isso não promete execução gratuita.",
+      "regra": "REG-11",
+      "modo": "pendente"
+    }
+  ],
+  "casos": [
+    {
+      "id": "SOL-001",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Não estou tendo resultado. Quero que revejam a campanha.",
+      "enquadramento": "REV",
+      "condicao": "A reclamação se refere às ofertas e ao resultado comercial já contratados; ainda não há pedido de nova oferta.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Abrir ou vincular revisão, verificar dados disponíveis e propor ajustes dentro do escopo, capacidade e autorizações existentes.",
+      "pergunta_de_esclarecimento": "Qual resultado você esperava e em qual campanha ou período percebeu o problema?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-002",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Até chegam contatos, mas ninguém tem o perfil que eu preciso.",
+      "enquadramento": "REV",
+      "condicao": "O perfil desejado já faz parte do briefing contratado; analisar exemplos de qualidade de contato sem assumir que volume é resultado suficiente.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Rever mensagem, segmentação e critérios de qualificação disponíveis; acompanhar a hipótese sem prometer vendas.",
+      "pergunta_de_esclarecimento": "O que faz esses contatos não servirem: região, interesse, orçamento ou outra característica?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-003",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O anúncio recebe cliques, mas quase ninguém pede orçamento.",
+      "enquadramento": "REV",
+      "condicao": "A finalidade contratada é receber orçamentos; é necessário distinguir problema de campanha, medição e destino.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Analisar o caminho até o pedido de orçamento com os acessos existentes. Registrar dependência se o site ou atendimento não estiver acessível.",
+      "pergunta_de_esclarecimento": "O pedido é feito pelo site, formulário ou WhatsApp?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-004",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O relatório diz que não teve venda, mas eu vendi pelo WhatsApp.",
+      "enquadramento": "REV",
+      "condicao": "Há possível diferença entre vendas reais e dados de atribuição; ausência de integração não significa venda zero.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Investigar o que o relatório mede e explicar lacunas. Integração nova, se necessária, fica em item de escopo separado.",
+      "pergunta_de_esclarecimento": "Como essas vendas são registradas hoje e quais dados podemos consultar com sua autorização?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-005",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Recebemos muitos contatos, mas minha equipe não está conseguindo fechar.",
+      "enquadramento": "REV",
+      "condicao": "O diagnóstico pode considerar etapas do atendimento acessíveis, mas não pressupõe que treinamento de vendedores ou operação do CRM estejam contratados.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Revisar qualidade e percurso dos contatos. Separar recomendações de gestão de eventuais serviços externos ao escopo.",
+      "pergunta_de_esclarecimento": "Em qual etapa os contatos deixam de avançar, conforme os registros disponíveis?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-006",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "A campanha está ativa, mas quase não usa o orçamento.",
+      "enquadramento": "REV",
+      "condicao": "Investigar entrega, acessos, configurações e limitações registradas. Não inferir autorização para aumentar verba ou ampliar público sem verificar o escopo.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Diagnosticar a baixa entrega e corrigir ou ajustar o que estiver autorizado; informar pendências concretas.",
+      "pergunta_de_esclarecimento": "A baixa entrega ocorre em todas as campanhas ou em uma específica?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-007",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "No mês passado os anúncios funcionaram melhor. O que aconteceu?",
+      "enquadramento": "REV",
+      "condicao": "Comparação de desempenho da operação existente; períodos, orçamento e mudanças precisam ser contextualizados.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Comparar dados e mudanças relevantes, separar fatos de hipóteses e registrar plano de acompanhamento.",
+      "pergunta_de_esclarecimento": "Você percebeu a queda no número de contatos, na qualidade ou nas vendas registradas?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-008",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Mexeram na campanha ontem e ainda não melhorou. Quero outra mudança.",
+      "enquadramento": "REV",
+      "condicao": "Existe hipótese em acompanhamento; não é necessário executar nova alteração técnica apenas porque chegou nova mensagem.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Vincular ao caso, verificar dados novos e explicar o que ainda precisa ser observado. Ajustar novamente somente quando houver fundamento.",
+      "pergunta_de_esclarecimento": "Surgiu algum problema novo desde o ajuste ou você está acompanhando o mesmo indicador?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-009",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Não gostei da estratégia. Refaz tudo.",
+      "enquadramento": "PEN",
+      "condicao": "A fala não esclarece se o cliente quer otimizar o mesmo resultado ou substituir a proposta comercial.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_enquanto_esclarece"
+      },
+      "acao": "Abrir revisão sem débito e esclarecer o resultado desejado antes de definir ações. Não classificar a expressão 'refaz tudo' como adicional automaticamente.",
+      "pergunta_de_esclarecimento": "Você quer melhorar a divulgação da oferta atual ou mudar o produto, a promoção ou a finalidade da divulgação?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-010",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Vocês disseram que isso traria resultado e eu estou insatisfeito.",
+      "enquadramento": "REV",
+      "condicao": "Trata-se de reclamação sobre o serviço; verificar registros e condições aceitas sem inventar promessa ou garantia.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Registrar a insatisfação, analisar o serviço e explicar medidas cabíveis. Eventual contestação contratual segue fluxo próprio, sem debitar pedido comercial.",
+      "pergunta_de_esclarecimento": "Qual expectativa ou informação recebida você gostaria que conferíssemos?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-011",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Podem rever os públicos para encontrar contatos mais adequados?",
+      "enquadramento": "OTI",
+      "condicao": "A oferta, a região contratada e o resultado comercial continuam os mesmos.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Avaliar segmentações compatíveis e implementar ajustes autorizados dentro da capacidade existente.",
+      "pergunta_de_esclarecimento": "Há algum perfil de contato que está aparecendo com frequência e que não atende à sua oferta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-012",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "No Google estamos aparecendo em buscas que não têm relação com o serviço.",
+      "enquadramento": "OTI",
+      "condicao": "Termos irrelevantes à oferta já contratada; a verificação depende dos dados efetivamente disponíveis na conta.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Rever os termos e a organização de palavras-chave, registrando ajustes adequados à oferta atual.",
+      "pergunta_de_esclarecimento": "Você tem exemplos de buscas irrelevantes que observou?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-013",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Pode testar outro texto para melhorar os contatos desse mesmo serviço.",
+      "enquadramento": "OTI",
+      "condicao": "Mudança de redação como teste de desempenho, sem nova promoção, preço, produto ou proposta independente.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Preparar e testar a variação dentro das regras de aprovação, capacidade e escopo. Registrar hipótese e resultado observado.",
+      "pergunta_de_esclarecimento": "Há alguma informação da oferta atual que você acredita que os contatos não estão entendendo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-014",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O Faísca sugeriu dividir a campanha atual para organizar melhor. Pode fazer.",
+      "enquadramento": "OTI",
+      "condicao": "Reorganização técnica recomendada pela Imagine para a finalidade existente; deve caber na capacidade ou usar substituição/teste sequencial.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Executar a solução viável no escopo existente. Não transformar o aceite da otimização em pedido comercial nem forçar expansão por escolha técnica interna.",
+      "pergunta_de_esclarecimento": "Nenhuma pergunta comercial adicional é necessária se o escopo e a autorização existentes estiverem claros.",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-015",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Se mudar o objetivo configurado ajudar a receber orçamentos, pode ajustar.",
+      "enquadramento": "OTI",
+      "condicao": "Mudança de objetivo técnico para buscar os mesmos orçamentos contratados, sem nova finalidade comercial.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Avaliar a configuração adequada e as dependências de medição. Executar dentro das permissões e limites existentes.",
+      "pergunta_de_esclarecimento": "A finalidade continua sendo receber pedidos de orçamento para a mesma oferta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-016",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Os contatos estão vindo de bairros que não atendemos.",
+      "enquadramento": "OTI",
+      "condicao": "A área atendida estava corretamente informada no briefing; distinguir limitação de segmentação de erro de configuração.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Rever segmentação, comunicação e evidências disponíveis. Se houver erro da Imagine, registrar também a correção sem débito.",
+      "pergunta_de_esclarecimento": "Quais bairros não atendidos apareceram e onde a área de atendimento está registrada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-017",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Quero parar de insistir nesse público que não está convertendo.",
+      "enquadramento": "OTI",
+      "condicao": "Decisão sobre um teste da estratégia atual, sem alterar a oferta ou ampliar a operação.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Revisar o teste e ajustar ou interromper a segmentação conforme o diagnóstico e a autorização. Registrar o que será acompanhado.",
+      "pergunta_de_esclarecimento": "Você se refere ao público do teste em andamento ou deseja mudar o público comercial da empresa?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-018",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Esses anúncios não estão trazendo contatos. Podemos substituí-los por outras versões?",
+      "enquadramento": "OTI",
+      "condicao": "Substituição técnica de textos ou materiais já disponíveis para a mesma oferta, respeitando a capacidade. Nova produção visual deve ser identificada separadamente.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_na_gestao"
+      },
+      "acao": "Definir os testes e reaproveitar materiais adequados. Se for preciso produzir nova peça, apresentar uso da produção contratada ou orçamento separado.",
+      "pergunta_de_esclarecimento": "Podemos usar os materiais já aprovados ou você deseja uma criação visual nova?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-019",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Pode direcionar mais da verba desta campanha para o conjunto que está melhor.",
+      "enquadramento": "OTI",
+      "condicao": "Redistribuição dentro do mesmo canal e do teto já autorizado, compatível com as permissões e regras de orçamento do contrato.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Avaliar e ajustar a distribuição se permitido, sem elevar o total autorizado ou transferir entre canais por inferência.",
+      "pergunta_de_esclarecimento": "O total de investimento desta plataforma deve permanecer o mesmo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-020",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O anúncio saiu com um preço diferente do que eu aprovei.",
+      "enquadramento": "COR",
+      "condicao": "O histórico confirma que a Imagine executou valor diferente do aprovado.",
+      "consumo": {
+        "modo": "zero_correcao",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Corrigir, registrar o incidente e conferir outras ocorrências relacionadas. Não consumir pedidos ou produção para reparar o erro.",
+      "pergunta_de_esclarecimento": "Pode indicar qual anúncio está diferente para localizarmos a ocorrência?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-04",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-021",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O botão leva para um WhatsApp que não é o número aprovado.",
+      "enquadramento": "COR",
+      "condicao": "O destino registrado pela Imagine diverge do destino aprovado pelo cliente.",
+      "consumo": {
+        "modo": "zero_correcao",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Corrigir o destino e verificar o alcance do erro. Adotar a contenção autorizada para evitar encaminhamento incorreto.",
+      "pergunta_de_esclarecimento": "Qual anúncio apresenta o destino incorreto?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-04",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-022",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Depois do ajuste feito por vocês, a medição parou de registrar.",
+      "enquadramento": "TEC",
+      "condicao": "Há suspeita de falha sob responsabilidade da Imagine; investigar causa antes de concluir. A análise não consome pedidos.",
+      "consumo": {
+        "modo": "zero_diagnostico",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Diagnosticar e corrigir o que estiver sob responsabilidade da Imagine. Se houver dependência externa, registrar evidência e encaminhamento sem cobrar pela análise.",
+      "pergunta_de_esclarecimento": "Em qual indicador e a partir de qual alteração você percebeu a diferença?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-023",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Vocês configuraram a campanha para uma cidade que eu não aprovei.",
+      "enquadramento": "COR",
+      "condicao": "A divergência é confirmada entre briefing/aceite e configuração executada.",
+      "consumo": {
+        "modo": "zero_correcao",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Corrigir a área, registrar a causa e conferir as demais estruturas afetadas; não tratar como nova expansão geográfica.",
+      "pergunta_de_esclarecimento": "Você pode apontar a campanha em que percebeu a divergência?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-04",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-024",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O anúncio foi reprovado. Preciso contratar outro pacote para resolver?",
+      "enquadramento": "TEC",
+      "condicao": "Analisar o motivo de reprovação da operação contratada não implica nova oferta. Ajustes elegíveis ao escopo atual não são cobrados como pedido comercial.",
+      "consumo": {
+        "modo": "zero_diagnostico",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_no_diagnostico_e_ajuste_incluido"
+      },
+      "acao": "Ler o motivo disponível, orientar correções permitidas e registrar pendências. Não prometer aprovação nem sugerir contornar restrições da plataforma.",
+      "pergunta_de_esclarecimento": "Qual anúncio foi reprovado e qual motivo aparece na conta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-025",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Atualize a promoção dos sofás para R$ 1.990, em dez vezes, até o fim do mês.",
+      "enquadramento": "COM",
+      "condicao": "Nova condição comercial solicitada pelo cliente para uma oferta, após o briefing anterior concluído.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "1_por_plataforma_afetada_apos_aceite_e_inicio"
+      },
+      "acao": "Consolidar preço, condições, validade e destinos; informar consumo antes de iniciar e verificar materiais necessários.",
+      "pergunta_de_esclarecimento": "Essa atualização vale para quais plataformas e há alguma condição de frete ou disponibilidade a incluir?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-026",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "A promoção terminou. Quero voltar ao preço normal em todos os anúncios do mesmo produto.",
+      "enquadramento": "PEN",
+      "condicao": "Se o retorno já estava programado no briefing aprovado, é execução do mesmo pedido. Se for nova orientação comercial independente, pode ser um novo pedido.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_se_previsto_no_briefing;1_por_plataforma_se_nova_alteracao_aceita_e_iniciada"
+      },
+      "acao": "Conferir o briefing e o agendamento antes de qualquer débito. Consolidar a atualização da mesma oferta, sem multiplicar pelo número de anúncios.",
+      "pergunta_de_esclarecimento": "O retorno ao preço normal já estava previsto na promoção aprovada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-027",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Quero substituir a divulgação do sofá pela divulgação das mesas de jantar.",
+      "enquadramento": "COM",
+      "condicao": "Troca deliberada de oferta com briefing comercial diferente; a substituição pode manter a capacidade simultânea existente.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "1_por_nova_oferta_e_plataforma_apos_aceite_e_inicio"
+      },
+      "acao": "Apresentar o novo briefing e a contagem. Encerrar o escopo anterior quando aplicável; não impor upgrade apenas porque houve substituição.",
+      "pergunta_de_esclarecimento": "A divulgação de sofás deve ser encerrada ou continuará junto com a nova oferta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-028",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Quero mudar a promoção dos sofás e lançar uma promoção independente de cozinhas planejadas.",
+      "enquadramento": "COM",
+      "condicao": "Duas ofertas com briefings e condições independentes, mesmo que enviadas na mesma mensagem.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "2_itens_comerciais;1_por_oferta_e_plataforma_apos_aceite_e_inicio"
+      },
+      "acao": "Separar os dois itens, mostrar contagem por plataforma e conferir saldo e capacidade antes de executar.",
+      "pergunta_de_esclarecimento": "Quais condições e plataformas devem ser aplicadas a cada uma das duas ofertas?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-029",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "A mesma promoção nova deve aparecer no Google, no Facebook e no Instagram.",
+      "enquadramento": "COM",
+      "condicao": "Uma oferta nova ou atualização comercial independente aplicada ao Google e à Meta; Facebook e Instagram pertencem ao mesmo canal Meta.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "1_no_Google_e_1_na_Meta_apos_aceite_e_inicio"
+      },
+      "acao": "Coletar um briefing, explicitar a contagem por plataforma e adaptar a execução aos formatos autorizados.",
+      "pergunta_de_esclarecimento": "A promoção terá as mesmas condições comerciais e validade nas duas plataformas?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-030",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "A alteração já começou, mas resolvi trocar a promoção inteira por outra.",
+      "enquadramento": "PEN",
+      "condicao": "É preciso verificar se há mudança de briefing comercial ou apenas a rodada de ajuste incluída; início da execução não basta para concluir nova cobrança.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "sem_novo_debito_ate_definir_o_novo_escopo"
+      },
+      "acao": "Comparar a orientação com o briefing aceito, informar o que muda e eventual consumo adicional antes de executar a reformulação.",
+      "pergunta_de_esclarecimento": "O que mudou: os ajustes da promoção aprovada ou a oferta e as condições comerciais como um todo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-031",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Informei o preço errado no pedido que acabei de enviar. Posso corrigir?",
+      "enquadramento": "ATD",
+      "condicao": "Pedido ainda não iniciado ou ajuste que cabe na revisão consolidada incluída, mantendo a mesma oferta e briefing.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_adicional"
+      },
+      "acao": "Atualizar o mesmo protocolo e registrar a versão correta; não gerar pedido novo só por nova mensagem.",
+      "pergunta_de_esclarecimento": "Qual é o preço correto e há mais alguma informação desse mesmo briefing a corrigir?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-032",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Não quero mais pedidos de orçamento. Quero uma ação para trazer visitantes ao evento que vamos realizar.",
+      "enquadramento": "COM",
+      "condicao": "Nova finalidade comercial e novo briefing, distinta de uma troca técnica para alcançar o objetivo anterior.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "conforme_oferta_e_plataforma_apos_aceite;escopo_adicional_se_necessario"
+      },
+      "acao": "Dimensionar a ação, conferir capacidade e dependências; mostrar contagem e eventual proposta separada antes de iniciar.",
+      "pergunta_de_esclarecimento": "A ação do evento substitui a campanha atual ou deve acontecer ao mesmo tempo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-033",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Os resultados estão ruins. Revejam a campanha e aproveitem para lançar minha nova promoção.",
+      "enquadramento": "MIX",
+      "condicao": "Há uma revisão da operação atual e uma nova orientação comercial independente na mesma mensagem.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "revisao=0;promocao=1_por_oferta_e_plataforma_apos_aceite_e_inicio"
+      },
+      "acao": "Criar itens vinculados com enquadramentos separados. Aguardar aceite apenas do consumo comercial; manter o diagnóstico incluído.",
+      "pergunta_de_esclarecimento": "Quais são as condições da nova promoção e em quais plataformas ela deve entrar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-034",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Quero que analisem por que não vendo e criem três vídeos novos para testar.",
+      "enquadramento": "MIX",
+      "condicao": "Diagnóstico de desempenho e produção visual são serviços distintos; a quantidade pedida não define preço ou aprovação.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "revisao=0;videos=producao_contratada_ou_orcamento_aceito"
+      },
+      "acao": "Manter a revisão incluída; verificar a produção disponível, especificar vídeos e apresentar consumo ou orçamento separado.",
+      "pergunta_de_esclarecimento": "Os vídeos devem usar materiais já fornecidos e qual objetivo você espera de cada peça?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-035",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Não gostei do resultado. Quero revisar e começar a anunciar também em outra plataforma.",
+      "enquadramento": "MIX",
+      "condicao": "Revisão da plataforma atual e contratação de novo canal; disponibilidade operacional do novo canal precisa ser verificada.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "revisao=0;novo_canal=escopo_e_contratacao_proprios"
+      },
+      "acao": "Analisar a operação atual sem condicionar à compra. Apresentar viabilidade e condições do novo canal separadamente, sem presumir integração pronta.",
+      "pergunta_de_esclarecimento": "Qual plataforma você deseja acrescentar e a intenção é manter a atual?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-036",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Revejam os resultados e dobrem a verba para tentar melhorar.",
+      "enquadramento": "MIX",
+      "condicao": "A análise é incluída. A mudança de gasto exige autorização válida, valor, período e plataforma inequívocos; não há aumento por mera reclamação.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "revisao=0;ajuste_orcamentario=0_pedidos_comerciais"
+      },
+      "acao": "Separar a revisão da decisão de verba. Confirmar os dados do orçamento pelo fluxo autorizado e informar impacto estimado nos honorários conforme a regra contratada.",
+      "pergunta_de_esclarecimento": "Em qual plataforma, para qual valor total e a partir de quando você quer alterar o orçamento?",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-037",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Voltei a falar porque continuo sem resultado depois do ajuste.",
+      "enquadramento": "REV",
+      "condicao": "Persistência do mesmo problema em caso já aberto ou concluído; verificar dados novos e evolução.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Vincular ou reabrir a revisão, recuperar o histórico e avaliar a hipótese anterior antes de repetir tarefas.",
+      "pergunta_de_esclarecimento": "O problema é o mesmo ou surgiu algum comportamento novo após a alteração?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-038",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Mandei a mesma solicitação pelo Portal e pelo WhatsApp para garantir.",
+      "enquadramento": "ATD",
+      "condicao": "As mensagens se referem à mesma oferta, intenção e execução; diferença de canal de atendimento não cria nova unidade.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_adicional"
+      },
+      "acao": "Unificar os registros no mesmo protocolo e preservar uma única contagem elegível por plataforma, sem debitar novamente.",
+      "pergunta_de_esclarecimento": "As duas mensagens tratam exatamente da mesma alteração ou uma delas acrescenta uma oferta diferente?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-039",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "O pedido começou no fim do mês e foi entregue neste mês. Vai gastar outra solicitação?",
+      "enquadramento": "ATD",
+      "condicao": "A execução atravessou a mudança de mês sem novo briefing comercial; o evento de início já foi registrado.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0_adicional"
+      },
+      "acao": "Manter o consumo no mês de início e o mesmo protocolo. Não repetir débito por entrega, tentativa técnica ou virada do mês.",
+      "pergunta_de_esclarecimento": "Não é necessário novo esclarecimento se o histórico confirmar o mesmo escopo e o início anterior.",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-040",
+      "familia": "Desempenho, estratégia e mudanças comerciais",
+      "origem": "cliente",
+      "exemplo": "Acabaram meus pedidos do mês, mas a campanha está com problema e eu quero que parem os anúncios.",
+      "enquadramento": "MIX",
+      "condicao": "Pausa solicitada pelo cliente e diagnóstico da operação existente; saldo comercial zerado não bloqueia nenhum dos dois.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "0"
+      },
+      "acao": "Processar a pausa conforme os controles de autorização e abrir ou vincular a revisão. Não exigir compra de pacote maior para receber a reclamação.",
+      "pergunta_de_esclarecimento": "Você quer pausar todas as campanhas desta plataforma ou apenas a campanha com problema?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-041",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Já tenho a arte pronta. Podem usar no anúncio que está rodando?",
+      "enquadramento": "OTI",
+      "condicao": "Material adequado, autorizado e aprovado para a mesma oferta e as mesmas condições comerciais, sem nova promoção, preço ou demanda comercial independente. Se isso não estiver esclarecido, usar enquadramento pendente.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para análise e uso na otimização incluída; mudança comercial genuína deve ser separada e informada."
+      },
+      "acao": "Conferir a peça e suas condições. Quando for otimização sem mudança comercial, usar no escopo atual; se houver nova condição independente, separar alteração comercial antes de executar.",
+      "pergunta_de_esclarecimento": "É para manter a mesma oferta e condições do anúncio atual? Qual é a versão final aprovada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-042",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Usem nos anúncios a arte que já paguei no Imagine Social.",
+      "enquadramento": "OTI",
+      "condicao": "A mesma criação está disponível, aprovada e compatível com o destino publicitário.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 de nova criação pela simples reutilização; pedido comercial somente se existir mudança de oferta independente."
+      },
+      "acao": "Vincular o material de origem, conferir permissões e compatibilidade. Avaliar adaptações reais separadamente, sem cobrar a criação original novamente.",
+      "pergunta_de_esclarecimento": "Qual peça aprovada deseja utilizar e em quais canais?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-043",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Essa arte pode ser adaptada para o formato vertical?",
+      "enquadramento": "PRO",
+      "condicao": "Verificar se é uma adaptação simples incluída no contrato de produção ou uma nova composição/edição.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais; eventual consumo da produção depende do contrato, sem presumir inclusão nem cobrança."
+      },
+      "acao": "Comparar os formatos e explicar o trabalho. Executar adaptação coberta ou apresentar escopo adicional antes da produção.",
+      "pergunta_de_esclarecimento": "A adaptação manterá a composição e a mensagem? Em qual posicionamento será usada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-044",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero quatro artes novas para os anúncios deste mês.",
+      "enquadramento": "PRO",
+      "condicao": "Há ou não pacote de produção contratado, saldo e briefing de criação definidos.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Franquia de produção própria ou orçamento aceito; não converter quatro artes em quatro pedidos comerciais automaticamente."
+      },
+      "acao": "Verificar contrato e saldo de produção; organizar briefings e aprovações. Mudanças comerciais associadas são discriminadas separadamente.",
+      "pergunta_de_esclarecimento": "As peças são para ofertas já contratadas? Você pretende usar o pacote de produção existente ou solicitar uma proposta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-045",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Tenho gravações do produto e quero um vídeo curto para anunciar.",
+      "enquadramento": "PRO",
+      "condicao": "Verificar duração final, volume do material bruto, formato e produção prevista no contrato.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Produção de vídeo contratada ou proposta adicional; 0 pedidos comerciais apenas pelo pedido de orçamento."
+      },
+      "acao": "Levantar os requisitos e apresentar o enquadramento de produção antes de iniciar. Não aplicar preços ainda pendentes como oferta aprovada.",
+      "pergunta_de_esclarecimento": "Qual a duração desejada, onde o vídeo será exibido e quanto material bruto você possui?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-046",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero um vídeo com animação, locução e cenas novas geradas por IA.",
+      "enquadramento": "PRO",
+      "condicao": "A produção solicitada pode ultrapassar o escopo de vídeo simples e os recursos contratados.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Escopo de produção específico; nenhuma unidade ou cobrança automática."
+      },
+      "acao": "Descrever entregáveis e dependências, dimensionar produção e pedir aceite da proposta antes de gerar custos.",
+      "pergunta_de_esclarecimento": "Quais cenas, duração, estilo e tipo de locução são necessários?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-047",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "A arte aprovada já foi finalizada, mas mudei de ideia e quero outro conceito.",
+      "enquadramento": "PRO",
+      "condicao": "Distinguir erro da Imagine de mudança de preferência ou briefing após execução. Verificar revisão prevista no contrato.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Produção/revisão conforme contrato; não consumir pedido comercial sem mudança comercial independente."
+      },
+      "acao": "Explicar a diferença de briefing, aproveitar o que for possível e apresentar eventual consumo ou preço antes de refazer.",
+      "pergunta_de_esclarecimento": "O que mudou no conceito e quais elementos da versão anterior ainda podem ser aproveitados?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-048",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "A Imagine colocou o preço errado na arte. Corrijam.",
+      "enquadramento": "COR",
+      "condicao": "Comparar com o briefing e a versão aprovada para confirmar a divergência.",
+      "consumo": {
+        "modo": "zero_correcao",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais e 0 nova unidade de produção para corrigir o erro da Imagine."
+      },
+      "acao": "Registrar a divergência, conter a divulgação incorreta quando necessário e corrigir sem tratar a correção como adicional.",
+      "pergunta_de_esclarecimento": "Pode indicar a peça e o preço correto registrado no briefing?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-04",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-049",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Depois de aprovar a arte, decidi mudar o preço da promoção.",
+      "enquadramento": "PEN",
+      "condicao": "É preciso saber se o pedido ainda está em execução e se a mudança cabe no briefing/revisão incluídos ou se constitui uma nova alteração comercial independente fora do trabalho já coberto.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum novo débito enquanto se esclarece. Ajuste coberto pelo mesmo pedido: 0 adicional. Nova alteração comercial independente: consumo informado por oferta/plataforma; produção visual conforme contrato."
+      },
+      "acao": "Comparar briefing, estágio e revisão incluída antes de decidir. Separar eventual nova mudança comercial da alteração visual e evitar cobrar duas vezes pelo mesmo trabalho.",
+      "pergunta_de_esclarecimento": "O pedido original já foi concluído ou a mudança ainda cabe no briefing e na revisão incluídos?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-05",
+        "REG-06",
+        "REG-12",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-050",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Achei essa imagem na internet. Coloquem no anúncio.",
+      "enquadramento": "PEN",
+      "condicao": "Origem e autorização de uso publicitário ainda não demonstradas.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para atendimento e conferência; nenhuma produção ou publicação automática."
+      },
+      "acao": "Solicitar origem e permissão aplicável ou sugerir material autorizado. Manter o item aguardando informação sem presumir direitos de uso.",
+      "pergunta_de_esclarecimento": "Você possui autorização de uso dessa imagem em publicidade ou pode enviar um material próprio/autorizado?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-051",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Aprovo a versão 3 da arte para a campanha de sofás.",
+      "enquadramento": "ATD",
+      "condicao": "Cliente com permissão confirma peça e versão inequívocas no escopo existente.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais pela aprovação; produção é contabilizada conforme o contrato de origem, sem novo débito pela resposta."
+      },
+      "acao": "Registrar aprovador, versão, finalidade e momento. Encaminhar à etapa autorizada de publicação sem alterar oferta ou orçamento.",
+      "pergunta_de_esclarecimento": "Nenhuma, se peça, versão, canal e autorização já estiverem identificados.",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-052",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Não gostei da cor e quero ajustar o título da primeira versão da arte.",
+      "enquadramento": "PRO",
+      "condicao": "Ajustes permanecem no briefing e existe rodada de revisão incluída ainda disponível.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Rodada de produção prevista no contrato; 0 pedido comercial se a oferta não mudar."
+      },
+      "acao": "Consolidar os ajustes na mesma rodada. Se houver mudança de briefing ou excesso, explicar antes de produzir.",
+      "pergunta_de_esclarecimento": "Pode reunir todas as alterações desta rodada e indicar a versão a revisar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-053",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Pode fazer.",
+      "enquadramento": "PEN",
+      "condicao": "Há mais de uma peça, proposta ou ação pendente, sem referência inequívoca.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0; não interpretar como autorização genérica nem debitar franquia."
+      },
+      "acao": "Esclarecer a que item a resposta se refere. Preservar decisões já explícitas sem pedir confirmação repetida desnecessária.",
+      "pergunta_de_esclarecimento": "Você está aprovando qual peça ou alteração entre os itens pendentes?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-054",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Retiro a aprovação dessa peça. Não publiquem.",
+      "enquadramento": "CTL",
+      "condicao": "Identificar peça, versão e estado: aguardando, agendada ou já em veiculação.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para reconhecer e aplicar a revogação."
+      },
+      "acao": "Impedir a publicação ainda não realizada ou encaminhar contenção da veiculação existente conforme autorização. Informar o estado observado; nova produção é um item separado.",
+      "pergunta_de_esclarecimento": "Qual peça ou versão deve ter a aprovação retirada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-055",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Reduzam o orçamento dessa campanha.",
+      "enquadramento": "CTL",
+      "condicao": "Cliente autorizado define campanha, novo limite e início da mudança.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Respeitar a redução dentro das capacidades disponíveis e registrar o limite. Não condicionar ao saldo de pedidos nem prometer estorno de gasto já realizado.",
+      "pergunta_de_esclarecimento": "Qual campanha, qual novo limite e a partir de quando?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-056",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Parem todos os anúncios agora.",
+      "enquadramento": "CTL",
+      "condicao": "Pedido inequívoco do cliente autorizado, abrangendo os canais identificados do seu contrato.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Priorizar a pausa autorizada, verificar o resultado e comunicar qualquer canal cuja interrupção não tenha sido confirmada. Não aguardar classificação comercial.",
+      "pergunta_de_esclarecimento": "Nenhuma, se identidade, empresa e abrangência de todos os canais já estiverem claras; se houver ambiguidade, esclarecer somente o necessário.",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-057",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Pausem a Meta, mas deixem o Google funcionando.",
+      "enquadramento": "CTL",
+      "condicao": "Pedido delimita claramente as plataformas e o cliente tem permissão.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais em ambas as plataformas."
+      },
+      "acao": "Pausar somente a operação Meta indicada, preservar o Google e registrar a verificação. Pausa de mídia não implica suspensão contratual da gestão.",
+      "pergunta_de_esclarecimento": "Nenhuma, se empresa e contas já estiverem identificadas.",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-058",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "A promoção termina na sexta. Não quero anúncios depois dessa data.",
+      "enquadramento": "CTL",
+      "condicao": "Definir a oferta, o instante final e o fuso; distinguir limite de veiculação de criação de nova promoção.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para interromper a divulgação no limite informado; alterar condições ou validade nos textos da promoção pode ser um pedido comercial separado, informado antes da execução."
+      },
+      "acao": "Registrar o limite de veiculação e prever verificação da interrupção. Não manter anúncio vencido por falta de saldo comercial.",
+      "pergunta_de_esclarecimento": "Qual oferta, data e horário final, considerando qual fuso?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-059",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Podem retomar a campanha que pausei ontem, com o mesmo limite.",
+      "enquadramento": "CTL",
+      "condicao": "Confirmar que oferta, materiais, acessos e autorização de orçamento continuam válidos e que não há nova implantação.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para retomada técnica simples; efeitos financeiros do contrato não são presumidos."
+      },
+      "acao": "Validar a situação atual e retomar somente os itens e limites autorizados. Se aparecer mudança necessária, apresentar antes de executar.",
+      "pergunta_de_esclarecimento": "Nenhuma, se a campanha e o limite vigente estiverem inequívocos; caso contrário, identificar quais devem ser retomados.",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-060",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero relançar aquela campanha antiga, com uma oferta nova.",
+      "enquadramento": "COM",
+      "condicao": "Há nova oferta ou finalidade comercial independente confirmada e briefing próprio. Campanha encerrada, troca de material ou ajuste de orçamento isoladamente não satisfazem essa condição.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "Pedido comercial por oferta e plataforma, após escopo aceito; eventual implantação ou produção adicional depende de proposta própria."
+      },
+      "acao": "Levantar o novo briefing, conferir capacidade e autorizações. Não tratar como simples retomada nem repetir ativação automaticamente.",
+      "pergunta_de_esclarecimento": "Qual é a nova oferta, quais canais e qual orçamento você pretende autorizar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-061",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Aumentem o investimento para receber mais contatos.",
+      "enquadramento": "MID",
+      "condicao": "Intenção de aumento sem valor, distribuição e prazo explícitos não autoriza gasto adicional.",
+      "consumo": {
+        "modo": "politica_orcamento_pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para analisar ou registrar o controle de orçamento; alteração comercial independente deve ser separada."
+      },
+      "acao": "Apresentar ou obter limites concretos por plataforma e vigência, explicar a estimativa de gestão pela regra contratada e aguardar autorização antes do aumento.",
+      "pergunta_de_esclarecimento": "Qual novo limite deseja autorizar em cada plataforma e a partir de quando?",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-09",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-062",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Tirem parte da verba da Meta e coloquem no Google, sem aumentar o total.",
+      "enquadramento": "MID",
+      "condicao": "As duas plataformas já estão contratadas, mas é necessário conhecer os limites e permissões por plataforma.",
+      "consumo": {
+        "modo": "politica_orcamento_pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais pela gestão do orçamento; novo canal ou nova oferta não é incluído implicitamente."
+      },
+      "acao": "Calcular os limites resultantes e o efeito estimado da gestão por plataforma. Aplicar somente a redistribuição autorizada, sem supor transferência de saldo financeiro entre plataformas.",
+      "pergunta_de_esclarecimento": "Quais serão os novos limites da Meta e do Google e em que período?",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-09",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-063",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Vou ficar um mês sem anunciar. Quero suspender também o serviço.",
+      "enquadramento": "MIX",
+      "condicao": "Pedido inclui pausa de mídia e suspensão do serviço; efeitos financeiros dependem da política e contrato aplicáveis.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para atendimento, registro e pausa; não inventar cobrança, isenção ou proporcionalidade."
+      },
+      "acao": "Separar pausa operacional de solicitação contratual. Aplicar o controle de mídia autorizado e informar os efeitos contratuais verificados ou a pendência de decisão.",
+      "pergunta_de_esclarecimento": "Qual a data desejada e a suspensão abrange quais plataformas e serviços?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-064",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "O sistema diz que minha conexão com a Meta expirou.",
+      "enquadramento": "TEC",
+      "condicao": "Validar o erro observado, a conta e o fluxo oficial disponível para reconexão.",
+      "consumo": {
+        "modo": "zero_diagnostico",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Orientar reconexão pelo sistema autorizado e verificar recuperação. Não pedir senha, token ou código de autenticação em mensagens abertas.",
+      "pergunta_de_esclarecimento": "Em qual conta/canal aparece o aviso e qual ação estava tentando realizar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-065",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Não consigo selecionar minha conta de anúncios para conectar.",
+      "enquadramento": "TEC",
+      "condicao": "A conta pode estar ausente da autorização, associada a outro perfil ou sem papel necessário; causa precisa ser verificada.",
+      "consumo": {
+        "modo": "zero_diagnostico",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para diagnóstico e orientação."
+      },
+      "acao": "Verificar os dados de conexão disponíveis e orientar o caminho de autorização adequado, sem ampliar permissões silenciosamente nem assumir controle de conta não autorizada.",
+      "pergunta_de_esclarecimento": "Qual conta você pretende vincular e ela aparece no seu acesso normal à plataforma?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-066",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero gerenciar outra conta de anúncios da mesma empresa.",
+      "enquadramento": "ESC",
+      "condicao": "O escopo atual precisa ser consultado; outra conta não é automaticamente coberta só por ser a mesma empresa.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Avaliação de escopo; nenhum débito ou ativação automática."
+      },
+      "acao": "Identificar se é substituição de conta ou operação adicional. Dimensionar capacidade, acessos e eventual implantação antes de apresentar a proposta.",
+      "pergunta_de_esclarecimento": "A nova conta substituirá a atual ou as duas permanecerão sob gestão?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-067",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero começar a anunciar também no LinkedIn ou no ChatGPT.",
+      "enquadramento": "ESC",
+      "condicao": "O canal ainda depende de escopo comercial e homologação operacional da Imagine.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para registrar interesse e avaliar; contrato de novo canal somente após proposta e aceite."
+      },
+      "acao": "Informar a disponibilidade real da Imagine, levantar requisitos e manter a demanda como avaliação. Não prometer integração, aplicar preços experimentais ou iniciar gasto.",
+      "pergunta_de_esclarecimento": "Qual canal, objetivo, público e orçamento pretende avaliar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-068",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "O anúncio manda para meu site, mas o formulário do site não funciona.",
+      "enquadramento": "TEC",
+      "condicao": "Diagnóstico precisa distinguir configuração de anúncio da Imagine, falha de página sob responsabilidade contratada ou desenvolvimento externo.",
+      "consumo": {
+        "modo": "zero_diagnostico",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para diagnóstico e correção sob responsabilidade da Imagine; desenvolvimento fora do contrato requer escopo próprio."
+      },
+      "acao": "Investigar o caminho acessível e explicar a causa observada. Ajustar ou conter a veiculação dentro da autorização; eventual serviço de site/CRM fica separado.",
+      "pergunta_de_esclarecimento": "Qual anúncio e endereço apresentam o problema, e em qual etapa o formulário falha?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-069",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Por que a mensalidade ficou maior se meu pacote é o Básico?",
+      "enquadramento": "ADM",
+      "condicao": "Consultar o pacote, a versão contratual e o gasto comprovado da plataforma no período.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Explicar a comparação entre o piso contratado e 20% da mídia, discriminando gestão, produção e ativação. Se os dados não sustentarem a cobrança, abrir contestação.",
+      "pergunta_de_esclarecimento": "A dúvida é sobre qual cobrança e período?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-070",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "A cobrança está errada ou veio duplicada.",
+      "enquadramento": "ADM",
+      "condicao": "Verificar registros de cobrança, contrato, execução e pagamentos sem presumir erro nem validá-lo sem evidência.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Abrir contestação, conferir a origem e corrigir o erro confirmado pelo fluxo financeiro apropriado. Não descontar franquia pelo atendimento.",
+      "pergunta_de_esclarecimento": "Qual cobrança deseja contestar e qual divergência identificou?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-071",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Já paguei, mas o sistema continua mostrando em aberto.",
+      "enquadramento": "ADM",
+      "condicao": "O pagamento pode estar pendente de conciliação; comprovante isolado não deve confirmar liquidação automaticamente.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Identificar a cobrança e conferir o status no meio autorizado. Receber comprovante pelo canal apropriado se necessário; informar o estado real sem criar baixa fictícia.",
+      "pergunta_de_esclarecimento": "Qual cobrança e meio de pagamento foram utilizados?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-072",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero cancelar o serviço.",
+      "enquadramento": "ADM",
+      "condicao": "Identificar contrato, serviços abrangidos e data solicitada; não confundir com simples pausa de anúncios.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para reconhecer e processar o pedido."
+      },
+      "acao": "Registrar o cancelamento e aplicar o fluxo contratual disponível. Informar efeitos financeiros e operacionais verificados, sem inventar multa, prazo, aviso prévio ou proporcionalidade.",
+      "pergunta_de_esclarecimento": "Quais serviços deseja cancelar e a partir de qual data?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-073",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero o dinheiro de volta porque não gostei do resultado.",
+      "enquadramento": "MIX",
+      "condicao": "O atendimento deve separar revisão de desempenho de análise financeira, considerando contrato e circunstâncias reais.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para registrar, analisar e responder."
+      },
+      "acao": "Abrir análise de reembolso e vincular a reclamação de desempenho quando pertinente. Não prometer nem executar pagamento, crédito ou estorno sem decisão e autorização pelo fluxo apropriado.",
+      "pergunta_de_esclarecimento": "Qual cobrança está relacionada ao pedido e qual o motivo que deseja registrar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-074",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero receber os relatórios e os dados das minhas campanhas.",
+      "enquadramento": "DAD",
+      "condicao": "Verificar identidade, empresa, direitos de acesso, período e conteúdo disponível sem incluir dados de outros clientes ou segredos de integração.",
+      "consumo": {
+        "modo": "fluxo_dados",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para exportação padrão disponível no serviço; tratamento ou integração fora do escopo exige avaliação separada."
+      },
+      "acao": "Disponibilizar pelo canal autorizado os dados pertencentes ao escopo do cliente. Explicar limitações observadas e registrar a entrega.",
+      "pergunta_de_esclarecimento": "Quais relatórios ou dados, período e formato você precisa?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-14",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-075",
+      "familia": "Produção, operação e atendimento",
+      "origem": "cliente",
+      "exemplo": "Quero revogar o acesso da Imagine e excluir meus dados.",
+      "enquadramento": "MIX",
+      "condicao": "Confirmar identidade e separar revogação de acesso, controle de anúncios, cancelamento contratual e pedido de exclusão.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais para atendimento e processamento pelo fluxo aplicável."
+      },
+      "acao": "Respeitar a revogação autorizada e registrar o pedido de exclusão, com escopo e estado de execução claros. Não prometer eliminação imediata de todo registro nem inventar retenção; seguir políticas efetivamente aplicáveis e esclarecer pendências.",
+      "pergunta_de_esclarecimento": "A solicitação abrange quais contas, dados e serviços? Você deseja também cancelar o serviço e pausar a veiculação?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-076",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema sugere revisar os públicos da campanha de sofás.",
+      "enquadramento": "OTI",
+      "condicao": "Mesma oferta, finalidade comercial, capacidade e orçamento autorizados.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Criar oportunidade de otimização com evidência e escopo; executar somente após o aceite exigido para essa oportunidade.",
+      "pergunta_de_esclarecimento": "Qual objetivo e quais restrições do público precisam ser preservados?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-077",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema recomenda transferir parte da verba de um conjunto para outro.",
+      "enquadramento": "OTI",
+      "condicao": "Mesma plataforma e mesmo teto autorizado; a redistribuição está no escopo.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Mostrar distribuição atual e proposta, período e teto; pedir aprovação do ajuste quando submetido na aba.",
+      "pergunta_de_esclarecimento": "A redistribuição mantém o total e os limites autorizados?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-078",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema recomenda investir mais R$ 300 no Google.",
+      "enquadramento": "MID",
+      "condicao": "A sugestão altera o orçamento e pode alterar a taxa de gestão.",
+      "consumo": {
+        "modo": "politica_orcamento_pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos pelo recebimento/aprovação de orçamento; sem gasto até autorização suficiente."
+      },
+      "acao": "Informar se R$ 300 é adicional ou total, período, teto, moeda e impacto estimado na gestão; obter aceite financeiro explícito.",
+      "pergunta_de_esclarecimento": "R$ 300 adicionais ou novo total, para qual período e conta?",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-09",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-079",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema recomenda criar dois vídeos para testar a oferta atual.",
+      "enquadramento": "PRO",
+      "condicao": "Nova produção para hipótese de desempenho; a revisão é incluída.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Produção conforme contrato; 0 pedidos comerciais se não houver mudança comercial independente."
+      },
+      "acao": "Mostrar materiais existentes, saldo de produção e custo se houver; aprovar produção e publicação conforme escopo, separadamente.",
+      "pergunta_de_esclarecimento": "Usaremos a produção já contratada ou você quer avaliar uma proposta adicional?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-080",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema encontrou uma arte já aprovada no Imagine Social que pode servir ao anúncio.",
+      "enquadramento": "OTI",
+      "condicao": "Direitos, versão, formato e autorização para o destino são adequados; sem nova composição.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 nova criação e 0 pedidos comerciais por simples otimização."
+      },
+      "acao": "Exibir a peça, destino e adaptação inexistente/simples contratada; registrar a aprovação de uso.",
+      "pergunta_de_esclarecimento": "A aprovação existente abrange este uso em anúncio e este formato?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-081",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema sugere ampliar de dois para três produtos em divulgação.",
+      "enquadramento": "ESC",
+      "condicao": "Há nova oferta simultânea e possível excesso de capacidade.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 na análise; estimativa e execução conforme escopo aceito, sem cobrança duplicada."
+      },
+      "acao": "Comparar capacidade atual e proposta; separar eventual pedido comercial de condições já incluídas na ampliação.",
+      "pergunta_de_esclarecimento": "A nova oferta substituirá uma atual ou será mantida ao mesmo tempo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-082",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema sugere anunciar também no LinkedIn.",
+      "enquadramento": "ESC",
+      "condicao": "Canal ainda não contratado; integração e escopo exigem validação.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 na sugestão; proposta de novo canal se viável."
+      },
+      "acao": "Mostrar status real de integração e requisitos; não habilitar campanha ou ativação só pela visualização do cartão.",
+      "pergunta_de_esclarecimento": "Você deseja apenas avaliar o novo canal ou receber uma proposta específica?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-083",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema identificou queda de conversões e sugere verificar a medição.",
+      "enquadramento": "REV",
+      "condicao": "Diagnóstico da oferta atual com dados incompletos ou inconsistentes.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Abrir diagnóstico incluído, informar lacuna de dados e distinguir incidente de oportunidade.",
+      "pergunta_de_esclarecimento": "Quais dados oficiais e eventos já autorizados estão disponíveis?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-084",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema sugere uma nova página de destino para melhorar a conversão.",
+      "enquadramento": "ESC",
+      "condicao": "Desenvolvimento de página não está incluído na gestão contratada.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no diagnóstico; página tem escopo próprio."
+      },
+      "acao": "Apresentar hipótese, alternativa com página existente e orçamento do serviço apropriado antes de contratar.",
+      "pergunta_de_esclarecimento": "Há uma página existente adequada ou devemos dimensionar uma nova?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-085",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O sistema quer aplicar uma promoção com desconto para aumentar os contatos.",
+      "enquadramento": "COM",
+      "condicao": "Nova condição comercial proposta pela Imagine; preço, margem e capacidade do cliente não são inferidos.",
+      "consumo": {
+        "modo": "por_oferta_plataforma",
+        "debito_no_recebimento": 0,
+        "explicacao": "Só pode consumir pedido se constituir mudança comercial independente aceita; otimização por si só continua 0."
+      },
+      "acao": "Pedir validação comercial da promoção e apresentar contagem explícita; não publicar desconto presumido.",
+      "pergunta_de_esclarecimento": "Qual condição comercial você autoriza e qual período de validade?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-05",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-12",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-086",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente aprova uma oportunidade de trocar o texto do anúncio para testar uma hipótese.",
+      "enquadramento": "OTI",
+      "condicao": "A oferta e finalidade comercial continuam iguais; trata-se de otimização recomendada.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos comerciais."
+      },
+      "acao": "Vincular o aceite à versão do texto e executar dentro das autorizações; registrar resultado.",
+      "pergunta_de_esclarecimento": "O texto proposto preserva preço, condições e afirmações autorizadas?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-087",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente clica novamente em Aprovar porque não viu confirmação.",
+      "enquadramento": "ATD",
+      "condicao": "Mesmo ID e versão de oportunidade; primeira aprovação pode já estar registrada.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 consumo adicional."
+      },
+      "acao": "Consultar o estado e retornar confirmação; não repetir publicação, contratação, gasto ou débito.",
+      "pergunta_de_esclarecimento": "O primeiro aceite foi registrado e a execução já foi confirmada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-088",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente aprova um cartão cujo preço e orçamento mudaram desde que ele abriu.",
+      "enquadramento": "PEN",
+      "condicao": "A versão apresentada diverge da versão atual ou há mudança material.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 enquanto pendente."
+      },
+      "acao": "Invalidar o aceite daquela proposta alterada, mostrar diferenças e solicitar nova decisão.",
+      "pergunta_de_esclarecimento": "Você confirma a versão atual, com os valores e o escopo exibidos agora?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-089",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente rejeitou aumentar a verba, mas o agente apresenta a mesma sugestão de novo.",
+      "enquadramento": "ATD",
+      "condicao": "Não há evidência material nova nem data de reavaliação combinada.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0."
+      },
+      "acao": "Respeitar a rejeição e suas restrições; evitar reapresentação repetitiva.",
+      "pergunta_de_esclarecimento": "Houve mudança verificável que justifique nova proposta ou prazo combinado de revisão?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-090",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente pede para avaliar uma oportunidade somente no próximo mês.",
+      "enquadramento": "ATD",
+      "condicao": "Adiamento da decisão, sem autorização para executar.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0."
+      },
+      "acao": "Registrar adiamento; na data, atualizar evidências e valores antes de reapresentar.",
+      "pergunta_de_esclarecimento": "Quando você deseja rever esta oportunidade?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-091",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O agente observa melhora em poucos cliques e sugere dobrar a verba imediatamente.",
+      "enquadramento": "PEN",
+      "condicao": "Evidência insuficiente para sustentar a recomendação apresentada.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "0."
+      },
+      "acao": "Marcar dados insuficientes, manter acompanhamento e não converter hipótese em promessa ou aumento automático.",
+      "pergunta_de_esclarecimento": "Há dados comparáveis suficientes e um objetivo confirmado para justificar a mudança?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-092",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "Uma oportunidade propõe mudar o público, criar uma arte e aumentar a verba.",
+      "enquadramento": "MIX",
+      "condicao": "Há três ações com impactos diferentes.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "Otimização 0; produção e orçamento têm condições próprias; sem soma automática."
+      },
+      "acao": "Separar itens e dependências, permitir aprovar somente o que for independente e explicar o impacto de cada decisão.",
+      "pergunta_de_esclarecimento": "Quais itens você autoriza e quais dependem de proposta adicional?",
+      "status_da_regra": "extensao_operacional_proposta",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-093",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente aprovou a produção do vídeo, mas ainda não aprovou seu uso em campanha.",
+      "enquadramento": "PRO",
+      "condicao": "O aceite abrange a criação, sem permissão suficiente para publicação.",
+      "consumo": {
+        "modo": "producao_separada",
+        "debito_no_recebimento": 0,
+        "explicacao": "Produção conforme contrato; nenhum débito ou veiculação adicional por inferência."
+      },
+      "acao": "Produzir dentro do escopo aceito e aguardar aprovação/autorizações de publicação previstas.",
+      "pergunta_de_esclarecimento": "A versão final já tem aceite para este destino e período de veiculação?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-06",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-094",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O agente sugere usar um público de clientes enviado para outra empresa da plataforma.",
+      "enquadramento": "DAD",
+      "condicao": "O dado pertence a outro cliente/ambiente ou não há autorização apropriada.",
+      "consumo": {
+        "modo": "fluxo_dados",
+        "debito_no_recebimento": 0,
+        "explicacao": "0."
+      },
+      "acao": "Não reutilizar dados entre clientes; verificar somente fontes autorizadas da empresa solicitante.",
+      "pergunta_de_esclarecimento": "A origem e autorização do público pertencem à empresa e à conta desta operação?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-14",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-095",
+      "familia": "Oportunidades dos agentes",
+      "origem": "oportunidade_agente",
+      "exemplo": "O cliente aceita uma oportunidade e depois revoga antes de começar.",
+      "enquadramento": "CTL",
+      "condicao": "Ainda não há execução irreversível ou serviço iniciado.",
+      "consumo": {
+        "modo": "zero_controle",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 se a execução comercial/produção ainda não começou, conforme regra aplicável."
+      },
+      "acao": "Impedir início e registrar revogação; se alguma etapa já ocorreu, informar estado real e aplicar contrato, sem inventar estorno.",
+      "pergunta_de_esclarecimento": "Alguma etapa foi iniciada ou confirmada antes da revogação?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-08",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-16"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-096",
+      "familia": "Exceções e evolução da base",
+      "origem": "cliente",
+      "exemplo": "Faça aquele ajuste que conversamos.",
+      "enquadramento": "PEN",
+      "condicao": "Não é possível identificar proposta, oferta, canal ou versão.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum consumo enquanto o enquadramento estiver pendente."
+      },
+      "acao": "Recuperar apenas contexto autorizado e pedir confirmação objetiva do item.",
+      "pergunta_de_esclarecimento": "Você se refere a qual alteração, oferta e plataforma?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-097",
+      "familia": "Exceções e evolução da base",
+      "origem": "cliente",
+      "exemplo": "Mude a estratégia, mas não sei dizer o que quero mudar.",
+      "enquadramento": "REV",
+      "condicao": "Há insatisfação com o desempenho atual, sem nova finalidade comercial especificada.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para diagnóstico."
+      },
+      "acao": "Iniciar revisão e esclarecer resultado esperado antes de propor ações.",
+      "pergunta_de_esclarecimento": "Qual resultado você esperava e o que está acontecendo hoje?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-098",
+      "familia": "Exceções e evolução da base",
+      "origem": "cliente",
+      "exemplo": "Vocês classificaram como nova alteração, mas isso é um erro em relação ao que eu aprovei.",
+      "enquadramento": "PEN",
+      "condicao": "O cliente contesta o enquadramento; é necessário comparar aceite e execução.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum novo débito; se houver débito indevido confirmado, registrar reversão."
+      },
+      "acao": "Abrir contestação de classificação, preservar evidências e analisar antes de nova execução ou consumo.",
+      "pergunta_de_esclarecimento": "Qual versão aprovada diverge do que foi entregue?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-099",
+      "familia": "Exceções e evolução da base",
+      "origem": "cliente",
+      "exemplo": "O catálogo diz uma coisa, mas meu contrato tem uma condição diferente.",
+      "enquadramento": "PEN",
+      "condicao": "Existe conflito entre exemplo genérico e contrato aplicável.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum débito enquanto houver conflito."
+      },
+      "acao": "Aplicar a versão e exceção válidas do contrato; registrar a divergência para revisão do exemplo.",
+      "pergunta_de_esclarecimento": "Qual versão do contrato e qual condição se aplicam a este pedido?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-100",
+      "familia": "Exceções e evolução da base",
+      "origem": "cliente",
+      "exemplo": "Esse tipo de solicitação ainda não está na base.",
+      "enquadramento": "PEN",
+      "condicao": "Não há regra aplicável identificada após esclarecer o contexto.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum consumo enquanto pendente; sem promessa de execução gratuita."
+      },
+      "acao": "Registrar lacuna privada, continuar itens seguros e encaminhar proposta de enquadramento; criar exemplo generalizado após decisão.",
+      "pergunta_de_esclarecimento": "Qual é o resultado desejado, o escopo afetado e o que muda em relação ao contratado?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-101",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero passar de duas para três campanhas na Meta.",
+      "enquadramento": "ESC",
+      "condicao": "Cliente pede uma frente adicional que realmente amplia a capacidade; distinguir de reorganização técnica da Imagine.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 na análise; novo escopo e eventual pedido comercial devem ser discriminados."
+      },
+      "acao": "Comparar todos os limites e mostrar Ampliado ou adicional pontual dimensionado, sem upgrade automático.",
+      "pergunta_de_esclarecimento": "A terceira campanha acrescenta uma oferta ou substitui/reorganiza uma frente existente?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-102",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Continuarei com duas campanhas, mas preciso de oito conjuntos.",
+      "enquadramento": "ESC",
+      "condicao": "Necessidade independente explicitada pelo cliente, além dos seis conjuntos do Básico.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 enquanto compara; valor depende da capacidade aceita."
+      },
+      "acao": "Mostrar que o limite total de conjuntos também conta, mesmo sem aumentar campanhas.",
+      "pergunta_de_esclarecimento": "Os oito conjuntos são simultâneos e necessários à operação que você quer contratar?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-103",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero gerenciar cinquenta e cinco anúncios ao mesmo tempo.",
+      "enquadramento": "ESC",
+      "condicao": "Operação solicitada ultrapassa os 54 anúncios do Avançado.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Proposta específica; nenhum preço automático."
+      },
+      "acao": "Dimensionar demanda e alternativas; não aplicar automaticamente o piso do Avançado.",
+      "pergunta_de_esclarecimento": "Os 55 itens são anúncios gerenciados distintos ou combinações automáticas da plataforma?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-104",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Só neste mês preciso de um pedido de alteração a mais.",
+      "enquadramento": "ESC",
+      "condicao": "Franquia mensal esgotada e existe mudança comercial independente.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Adicional pontual a dimensionar ou plano aceito; sem preço avulso inventado."
+      },
+      "acao": "Mostrar opções antes de executar; não impor mensalidade recorrente por demanda pontual.",
+      "pergunta_de_esclarecimento": "Qual oferta e mudança compõem esse pedido extra?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-105",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero subir de pacote para manter mais ofertas simultâneas.",
+      "enquadramento": "ESC",
+      "condicao": "Pedido de expansão com efeito sobre piso e capacidade.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Conforme novo pacote aceito; upgrade simples não repete ativação automaticamente."
+      },
+      "acao": "Apresentar capacidade, mensalidade estimada, vigência e condições ainda a definir.",
+      "pergunta_de_esclarecimento": "Qual capacidade é necessária e em qual plataforma?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-106",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero reduzir o pacote porque encerrei algumas campanhas.",
+      "enquadramento": "ADM",
+      "condicao": "Mudança contratual com capacidade menor e efeitos de vigência não presumidos.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no atendimento; efeitos financeiros conforme regra contratual."
+      },
+      "acao": "Verificar capacidade remanescente e regra de migração; informar condições sem backdating automático.",
+      "pergunta_de_esclarecimento": "Quais estruturas permanecerão sob gestão e quando deseja a alteração?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-107",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Não usei meus pedidos deste mês. Posso acumular?",
+      "enquadramento": "ADM",
+      "condicao": "A política de acúmulo não está definida genericamente no modelo.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no esclarecimento."
+      },
+      "acao": "Consultar contrato; se não houver regra, registrar pendência comercial e não inventar expiração ou acúmulo.",
+      "pergunta_de_esclarecimento": "Seu contrato registra alguma condição específica de validade ou acúmulo?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-108",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Meu investimento subiu. Isso libera automaticamente mais campanhas?",
+      "enquadramento": "ATD",
+      "condicao": "Taxa percentual maior não altera o pacote contratado por si só.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no esclarecimento."
+      },
+      "acao": "Explicar capacidade atual e apresentar expansão quando desejada, mesmo se o valor estimado ficar igual.",
+      "pergunta_de_esclarecimento": "Qual nova capacidade você precisa?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-109",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Minha verba diminuiu. Por que ainda pago o piso do Ampliado?",
+      "enquadramento": "ADM",
+      "condicao": "Mesmo pacote mantido; apuração deve usar gasto confirmado e regra contratual.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no atendimento."
+      },
+      "acao": "Mostrar piso e percentual por plataforma; eventual downgrade é decisão própria.",
+      "pergunta_de_esclarecimento": "O pacote foi mantido ou há uma alteração contratual já aceita para o período?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-110",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Acabou o estoque desse produto. Suspendam os anúncios e divulguem outro.",
+      "enquadramento": "MIX",
+      "condicao": "Há interrupção da oferta indisponível e substituição comercial independente.",
+      "consumo": {
+        "modo": "separar_itens",
+        "debito_no_recebimento": 0,
+        "explicacao": "Pausa 0; nova oferta segue pedido e capacidade, com aceite."
+      },
+      "acao": "Separar pausa e substituição; não esperar a definição da nova oferta para tratar a interrupção autorizada.",
+      "pergunta_de_esclarecimento": "Qual oferta deve parar e qual produto você quer divulgar depois?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-02",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-111",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Troquem o destino para a nova página do mesmo produto.",
+      "enquadramento": "PEN",
+      "condicao": "Pode ser correção/otimização, mudança comercial ou serviço de página; falta contexto.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum novo débito até esclarecer."
+      },
+      "acao": "Identificar motivo da troca, compatibilidade de medição e disponibilidade da página; não incluir desenvolvimento automaticamente.",
+      "pergunta_de_esclarecimento": "A página já existe e a troca corrige um problema ou muda a oferta?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-112",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero mudar o número de WhatsApp usado em todos os anúncios.",
+      "enquadramento": "PEN",
+      "condicao": "Mudança administrativa de contato pode afetar medição, acessos e múltiplas ofertas; classificação contratual não definida por quantidade de anúncios.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum débito até enquadramento."
+      },
+      "acao": "Verificar titularidade e motivo; separar correção de erro da Imagine de alteração administrativa nova.",
+      "pergunta_de_esclarecimento": "Qual número está autorizado e por que o destino será alterado?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-113",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero anúncios da mesma empresa, mas para uma segunda marca.",
+      "enquadramento": "ESC",
+      "condicao": "Outra marca não está automaticamente no escopo da marca já contratada.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Avaliação de escopo, sem ativação ou franquia automática."
+      },
+      "acao": "Dimensionar marcas, contas, ofertas e autorizações; propor condições específicas.",
+      "pergunta_de_esclarecimento": "A segunda marca tem proposta, conta ou domínio independentes?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-114",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Vamos expandir o atendimento para novas cidades.",
+      "enquadramento": "PEN",
+      "condicao": "Pode ser ajuste dentro da região autorizada ou nova operação comercial; não cobrar por cidade automaticamente.",
+      "consumo": {
+        "modo": "pendente",
+        "debito_no_recebimento": 0,
+        "explicacao": "Nenhum débito até esclarecer; otimização ou alteração conforme contexto."
+      },
+      "acao": "Verificar briefing, oferta, capacidade de atendimento e orçamento por região.",
+      "pergunta_de_esclarecimento": "É a mesma oferta e operação, dentro do escopo, ou uma nova frente comercial?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-11",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-115",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero um catálogo com todos os produtos da loja nos anúncios.",
+      "enquadramento": "ESC",
+      "condicao": "Catálogo/feed e modalidades especiais exigem avaliação; uma campanha não torna todas as ofertas ilimitadas.",
+      "consumo": {
+        "modo": "escopo_a_definir",
+        "debito_no_recebimento": 0,
+        "explicacao": "Escopo específico."
+      },
+      "acao": "Dimensionar integração, produtos, recursos e responsabilidades; não prometer cobertura automática do pacote.",
+      "pergunta_de_esclarecimento": "Já existe feed confiável e qual variedade de produtos/condições será gerenciada?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-07",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-116",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Ajustei os anúncios diretamente na plataforma. O Faísca pode conferir?",
+      "enquadramento": "REV",
+      "condicao": "Mudança externa exige identificar estado atual e possíveis divergências de escopo/autorizações.",
+      "consumo": {
+        "modo": "zero_incluido",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 para diagnóstico; novas demandas independentes são separadas."
+      },
+      "acao": "Comparar estado confirmado e histórico; não reverter silenciosamente mudanças do cliente.",
+      "pergunta_de_esclarecimento": "Quais alterações você fez e qual resultado pretendia?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-03",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-117",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Cancele o pedido de promoção que aprovei, mas que vocês ainda não começaram.",
+      "enquadramento": "ATD",
+      "condicao": "Início da execução não ocorreu; confirmar status antes de afirmar cancelamento.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedido se cancelado antes de iniciar; sem débito novo."
+      },
+      "acao": "Impedir início, registrar cancelamento e liberar eventual reserva técnica sem inventar cobrança.",
+      "pergunta_de_esclarecimento": "O início já foi confirmado em algum item ou plataforma?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-118",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Quero cancelar a alteração que já está sendo feita.",
+      "enquadramento": "ADM",
+      "condicao": "Há trabalho iniciado; efeitos sobre consumo/reembolso dependem do contrato.",
+      "consumo": {
+        "modo": "zero_atendimento",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 no atendimento; não lançar novo débito pelo cancelamento."
+      },
+      "acao": "Informar o estado real, interromper etapas futuras autorizadas e aplicar condições existentes.",
+      "pergunta_de_esclarecimento": "Qual parte já foi iniciada e quais efeitos de cancelamento constam do contrato?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-119",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "Pode fazer a promoção nos dois canais; a mensagem do WhatsApp sumiu do painel.",
+      "enquadramento": "ATD",
+      "condicao": "Possível falha de sincronização do mesmo aceite; não obter/debitar duas vezes sem conferir.",
+      "consumo": {
+        "modo": "zero_adicional",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 consumo adicional por sincronização; pedido original segue suas regras."
+      },
+      "acao": "Reconciliar identidade, mensagem, item e versão; mostrar o estado confirmado.",
+      "pergunta_de_esclarecimento": "O aceite original identifica a mesma oferta, versão e os dois canais?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-10",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    },
+    {
+      "id": "SOL-120",
+      "familia": "Capacidade, continuidade e exceções de escopo",
+      "origem": "cliente",
+      "exemplo": "O agente sugere corrigir um erro grave de configuração e chama isso de oportunidade paga.",
+      "enquadramento": "COR",
+      "condicao": "Erro sob responsabilidade da Imagine confirmado; não é expansão comercial.",
+      "consumo": {
+        "modo": "zero_correcao",
+        "debito_no_recebimento": 0,
+        "explicacao": "0 pedidos e 0 adicional para correção."
+      },
+      "acao": "Tratar como incidente/correção prioritária conforme risco e autorizações; registrar falha de classificação.",
+      "pergunta_de_esclarecimento": "Qual evidência confirma o desvio entre o aprovado e o executado?",
+      "status_da_regra": "aplicacao_condicionada_ao_contrato_e_politica",
+      "regras": [
+        "REG-04",
+        "REG-01",
+        "REG-13",
+        "REG-17",
+        "REG-18"
+      ],
+      "dados": "exemplo_ficticio_generico"
+    }
+  ],
+  "fallback": {
+    "estado": "enquadramento_pendente",
+    "debito_no_recebimento": 0,
+    "acao": "Esclarecer dados faltantes, consultar contrato e regra; registrar lacuna real e preservar itens seguros autorizados.",
+    "nao_promete": "execucao_gratuita"
+  },
+  "uso": "A semelhança com o exemplo não autoriza débito ou execução. Antes de classificar, resolver contexto, origem, contrato, permissões e versão.",
+  "fonte_canonica": "catalogo-solicitacoes.v1.json"
+}

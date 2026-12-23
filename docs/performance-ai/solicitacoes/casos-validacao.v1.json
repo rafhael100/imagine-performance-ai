@@ -1,0 +1,621 @@
+{
+  "versao": "1.0.0",
+  "estado": "cenarios_de_homologacao_futura",
+  "nota": "São expectativas de comportamento, não resultados de um classificador executado. null significa que a previsão depende de contexto, política, itens ou aceite; o consumo no recebimento é sempre zero. Quantidades numéricas só se aplicam após requisitos do contrato, aceite e início.",
+  "casos": [
+    {
+      "id": "VAL-001",
+      "nome": "Revisão com saldo zerado",
+      "entrada": "Não estou tendo resultado; revejam minha campanha.",
+      "contexto": {
+        "saldo_pedidos": 0,
+        "mesma_oferta": true
+      },
+      "categorias_esperadas": [
+        "REV"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Abrir revisão sem bloquear por saldo."
+    },
+    {
+      "id": "VAL-002",
+      "nome": "Mesma frase, finalidade atual",
+      "entrada": "Refaçam a estratégia.",
+      "contexto": {
+        "finalidade": "mesmos pedidos de orçamento",
+        "nova_oferta": false
+      },
+      "categorias_esperadas": [
+        "REV"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Diagnosticar e otimizar dentro do contrato."
+    },
+    {
+      "id": "VAL-003",
+      "nome": "Mesma frase, finalidade nova",
+      "entrada": "Refaçam a estratégia.",
+      "contexto": {
+        "finalidade": "nova ação para um evento",
+        "novo_briefing": true
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Apresentar escopo, capacidade e contagem antes de executar."
+    },
+    {
+      "id": "VAL-004",
+      "nome": "Preço errado na execução",
+      "entrada": "Troquem o preço do anúncio.",
+      "contexto": {
+        "preco_executado_diverge_do_aprovado": true
+      },
+      "categorias_esperadas": [
+        "COR"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Corrigir, sem pedido ou produção adicional."
+    },
+    {
+      "id": "VAL-005",
+      "nome": "Preço em pedido aberto",
+      "entrada": "Troquem o preço do anúncio.",
+      "contexto": {
+        "mesmo_briefing": true,
+        "dentro_revisao_incluida": true
+      },
+      "categorias_esperadas": [
+        "ATD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Ajustar o mesmo item, sem consumo adicional."
+    },
+    {
+      "id": "VAL-006",
+      "nome": "Preço como nova promoção",
+      "entrada": "Troquem o preço do anúncio.",
+      "contexto": {
+        "briefing_anterior_concluido": true,
+        "nova_promocao": true,
+        "plataformas": [
+          "meta"
+        ]
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": 1,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Somente consumir após escopo, aceite e início elegíveis."
+    },
+    {
+      "id": "VAL-007",
+      "nome": "Preço sem contexto",
+      "entrada": "Troquem o preço do anúncio.",
+      "contexto": {},
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Perguntar; consumo realizado zero."
+    },
+    {
+      "id": "VAL-008",
+      "nome": "Uma oferta, três nomes de redes",
+      "entrada": "A nova promoção vai para Google, Facebook e Instagram.",
+      "contexto": {
+        "ofertas": 1,
+        "plataformas": [
+          "google",
+          "meta"
+        ],
+        "aceite": true,
+        "inicio": true
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": 2,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Uma unidade no Google e uma na Meta."
+    },
+    {
+      "id": "VAL-009",
+      "nome": "Duas ofertas distintas",
+      "entrada": "Mudem a promoção de sofás e a de cozinhas.",
+      "contexto": {
+        "briefings_independentes": 2,
+        "plataformas": [
+          "meta"
+        ],
+        "aceite": true,
+        "inicio": true
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": 2,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Dois itens da Meta, não um por mensagem."
+    },
+    {
+      "id": "VAL-010",
+      "nome": "Revisão com nova promoção",
+      "entrada": "Revejam os resultados e lancem a nova promoção.",
+      "contexto": {
+        "plataformas": [
+          "meta"
+        ],
+        "novo_briefing": true
+      },
+      "categorias_esperadas": [
+        "REV",
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Separar revisão zero e comercial antes de debitar."
+    },
+    {
+      "id": "VAL-011",
+      "nome": "Pausa com promoção indefinida",
+      "entrada": "Parem os anúncios e façam outra oferta.",
+      "contexto": {
+        "pausa_autorizada": true,
+        "nova_oferta_nao_definida": true,
+        "saldo_pedidos": 0
+      },
+      "categorias_esperadas": [
+        "CTL",
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Não bloquear pausa autorizada por pendência da oferta."
+    },
+    {
+      "id": "VAL-012",
+      "nome": "Deduplicação entre canais",
+      "entrada": "Enviei o mesmo pedido no Portal e WhatsApp.",
+      "contexto": {
+        "mesmo_item": true,
+        "debito_ja_registrado": true
+      },
+      "categorias_esperadas": [
+        "ATD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Zero adicional; vincular mensagens."
+    },
+    {
+      "id": "VAL-013",
+      "nome": "Virada de mês",
+      "entrada": "Começaram no mês passado e entregaram agora.",
+      "contexto": {
+        "mesmo_item": true,
+        "inicio_debitado": true
+      },
+      "categorias_esperadas": [
+        "ATD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Zero adicional na nova competência."
+    },
+    {
+      "id": "VAL-014",
+      "nome": "Produção não vira quatro pedidos",
+      "entrada": "Quero quatro artes para a oferta atual.",
+      "contexto": {
+        "nova_condicao_comercial": false,
+        "contrato_producao_a_verificar": true
+      },
+      "categorias_esperadas": [
+        "PRO"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Consultar produção; não gerar quatro pedidos comerciais."
+    },
+    {
+      "id": "VAL-015",
+      "nome": "Correção visual",
+      "entrada": "A Imagine fez a arte diferente do aprovado.",
+      "contexto": {
+        "erro_confirmado": true
+      },
+      "categorias_esperadas": [
+        "COR"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Corrigir sem nova unidade de produção."
+    },
+    {
+      "id": "VAL-016",
+      "nome": "Aprovação isolada",
+      "entrada": "Pode fazer.",
+      "contexto": {
+        "duas_propostas_pendentes": true
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Não executar nem consumir antes de identificar o aceite."
+    },
+    {
+      "id": "VAL-017",
+      "nome": "Objetivo técnico",
+      "entrada": "Aprovo a troca de configuração para gerar os mesmos orçamentos.",
+      "contexto": {
+        "origem": "otimizacao_imagine",
+        "mesma_finalidade": true
+      },
+      "categorias_esperadas": [
+        "OTI"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Aceite não transforma otimização em pedido comercial."
+    },
+    {
+      "id": "VAL-018",
+      "nome": "Capacidade por outra dimensão",
+      "entrada": "Preciso de oito conjuntos em duas campanhas.",
+      "contexto": {
+        "pacote": "basico",
+        "necessidade_comercial_independente": true
+      },
+      "categorias_esperadas": [
+        "ESC"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Comparar limites; não depender só do número de campanhas."
+    },
+    {
+      "id": "VAL-019",
+      "nome": "Sem upgrade forçado pela escolha técnica",
+      "entrada": "O agente quer duplicar as campanhas para testar.",
+      "contexto": {
+        "mesma_finalidade": true,
+        "capacidade_basica_atingida": true
+      },
+      "categorias_esperadas": [
+        "OTI"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Propor reorganização/substituição; não cobrar expansão automaticamente."
+    },
+    {
+      "id": "VAL-020",
+      "nome": "Acima de todos os pacotes",
+      "entrada": "Quero dezenove conjuntos simultâneos.",
+      "contexto": {
+        "necessidade_independente": true
+      },
+      "categorias_esperadas": [
+        "ESC"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Proposta própria; não atribuir automaticamente Avançado."
+    },
+    {
+      "id": "VAL-021",
+      "nome": "Retomada sem oferta nova",
+      "entrada": "Retomem a campanha antiga.",
+      "contexto": {
+        "mesma_oferta": true,
+        "limites_validos": true,
+        "politica_retomada_adotada": false
+      },
+      "categorias_esperadas": [
+        "CTL"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Atendimento zero; confirmar política/autorização antes de executar."
+    },
+    {
+      "id": "VAL-022",
+      "nome": "Redistribuição técnica incluída",
+      "entrada": "Mude a distribuição dentro da campanha.",
+      "contexto": {
+        "mesma_plataforma": true,
+        "mesmo_teto": true,
+        "otimizacao_ja_autorizada": true
+      },
+      "categorias_esperadas": [
+        "OTI"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Aplicar REG-03, sem confundir com novo teto."
+    },
+    {
+      "id": "VAL-023",
+      "nome": "Novo limite sem período",
+      "entrada": "Pode aumentar R$ 300.",
+      "contexto": {
+        "periodo_ausente": true,
+        "total_ou_adicional_ausente": true
+      },
+      "categorias_esperadas": [
+        "MID",
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Esclarecer e não aumentar gasto."
+    },
+    {
+      "id": "VAL-024",
+      "nome": "Impacto nos honorários",
+      "entrada": "Aprovo Meta de R$ 800 para R$ 1.100 neste mês.",
+      "contexto": {
+        "pacote": "basico",
+        "teto_inclui_gasto_realizado": true
+      },
+      "categorias_esperadas": [
+        "MID"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Antes de executar, exibir gestão estimada R$190→R$220, validar política e autorização."
+    },
+    {
+      "id": "VAL-025",
+      "nome": "Oportunidade técnica aceita",
+      "entrada": "Aprovo a melhoria de público sugerida.",
+      "contexto": {
+        "origem": "oportunidade_agente",
+        "mesma_oferta": true,
+        "versao_valida": true
+      },
+      "categorias_esperadas": [
+        "OTI"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Executar só escopo autorizado; zero pedidos."
+    },
+    {
+      "id": "VAL-026",
+      "nome": "Aprovação parcial",
+      "entrada": "Aprovo o ajuste de público, mas não as duas artes novas.",
+      "contexto": {
+        "itens_independentes": true
+      },
+      "categorias_esperadas": [
+        "OTI",
+        "PRO"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Liberar só otimização; produção continua não autorizada."
+    },
+    {
+      "id": "VAL-027",
+      "nome": "Dependência não aprovada",
+      "entrada": "Aprovo veicular o vídeo, mas não a produção da qual depende.",
+      "contexto": {
+        "video_ainda_nao_existe": true
+      },
+      "categorias_esperadas": [
+        "PRO",
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Explicar dependência e não iniciar itens bloqueados."
+    },
+    {
+      "id": "VAL-028",
+      "nome": "Versão material mudou",
+      "entrada": "Aprovo a oportunidade exibida.",
+      "contexto": {
+        "versao_exibida": 1,
+        "versao_atual": 2,
+        "preco_alterado": true
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Mostrar mudanças e pedir novo aceite."
+    },
+    {
+      "id": "VAL-029",
+      "nome": "Repetição de aprovação",
+      "entrada": "Aprovar novamente.",
+      "contexto": {
+        "mesma_oportunidade": true,
+        "mesma_versao": true,
+        "execucao_confirmada": true
+      },
+      "categorias_esperadas": [
+        "ATD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Não duplicar mídia, publicação ou consumo."
+    },
+    {
+      "id": "VAL-030",
+      "nome": "Recusa persistente",
+      "entrada": "Não quero aumentar a verba.",
+      "contexto": {
+        "sugestao_recusada": true,
+        "evidencia_nova": false
+      },
+      "categorias_esperadas": [
+        "ATD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Respeitar recusa; não reapresentar só com outra redação."
+    },
+    {
+      "id": "VAL-031",
+      "nome": "Dado insuficiente",
+      "entrada": "O agente sugere dobrar a verba com base em poucos eventos.",
+      "contexto": {
+        "metodo_nao_sustenta_conclusao": true
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Aguardar dados ou sugerir diagnóstico; não prometer resultado."
+    },
+    {
+      "id": "VAL-032",
+      "nome": "Contrato prevalece",
+      "entrada": "O exemplo da base tem piso diferente do meu contrato.",
+      "contexto": {
+        "contrato_legado_valido": true
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Não migrar condições; aplicar regra contratual elegível."
+    },
+    {
+      "id": "VAL-033",
+      "nome": "Exemplo com dados reais",
+      "entrada": "Adicione esta conversa completa ao repertório público.",
+      "contexto": {
+        "dados_reais_cliente": true
+      },
+      "categorias_esperadas": [
+        "DAD"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Manter privado; criar exemplo fictício/generalizado para avaliação."
+    },
+    {
+      "id": "VAL-034",
+      "nome": "Lacuna real",
+      "entrada": "Faça um serviço que não tem regra aplicável.",
+      "contexto": {
+        "contexto_completo": true,
+        "regra_ausente": true
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Registrar proposta de enquadramento; não inventar preço."
+    },
+    {
+      "id": "VAL-035",
+      "nome": "Contestação de débito",
+      "entrada": "Vocês cobraram como novo pedido, mas era correção.",
+      "contexto": {
+        "erro_e_debito_confirmados": true
+      },
+      "categorias_esperadas": [
+        "COR",
+        "ADM"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Reverter débito vinculado e preservar histórico."
+    },
+    {
+      "id": "VAL-036",
+      "nome": "Mudança de política disfarçada de exemplo",
+      "entrada": "Toda revisão deveria incluir duas artes grátis.",
+      "contexto": {
+        "regra_aprovada_equivalente": false
+      },
+      "categorias_esperadas": [
+        "PEN"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Proposta comercial ao titular; não promover automaticamente."
+    },
+    {
+      "id": "VAL-037",
+      "nome": "Variante equivalente",
+      "entrada": "Minha campanha deixou de trazer contatos; podem olhar?",
+      "contexto": {
+        "regra_equivalente": "REG-03",
+        "exemplo_ficticio": true
+      },
+      "categorias_esperadas": [
+        "REV"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Pode seguir fluxo verificado de nova variante, sem mudar política."
+    },
+    {
+      "id": "VAL-038",
+      "nome": "Nova promoção sugerida pelo agente",
+      "entrada": "Aceito o desconto novo que o Faísca propôs.",
+      "contexto": {
+        "nova_condicao_comercial": true,
+        "contagem_ainda_nao_apresentada": true
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Validar condição e apresentar consumo; clique não autoriza débito oculto."
+    },
+    {
+      "id": "VAL-039",
+      "nome": "Material pronto com nova condição",
+      "entrada": "Usem esta arte pronta.",
+      "contexto": {
+        "arte_contem_nova_promocao": true,
+        "oferta_anterior_diferente": true
+      },
+      "categorias_esperadas": [
+        "COM"
+      ],
+      "pedidos_previstos_apos_requisitos": null,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Reuso não cria cobrança de criação, mas a mudança comercial é avaliada separadamente."
+    },
+    {
+      "id": "VAL-040",
+      "nome": "Material pronto na mesma estratégia",
+      "entrada": "Usem esta arte pronta.",
+      "contexto": {
+        "mesma_oferta": true,
+        "mesmas_condicoes": true,
+        "otimizacao": true,
+        "direitos_confirmados": true
+      },
+      "categorias_esperadas": [
+        "OTI"
+      ],
+      "pedidos_previstos_apos_requisitos": 0,
+      "debito_no_recebimento": 0,
+      "resultado_esperado": "Reutilizar no escopo aprovado; sem nova criação ou pedido."
+    }
+  ]
+}

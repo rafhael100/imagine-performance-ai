@@ -8,7 +8,7 @@ Repositório dedicado ao **planejamento funcional, arquitetura, governança, dec
 
 [Pacotes aprovados e guia de implementação para o Work](docs/performance-ai/PERF-COM-2026-12-23-PACOTES-APROVADOS-GUIA-WORK.md): Básico, Ampliado e Avançado para Meta e Google; cinco limites por pacote; pisos de R$ 190/R$ 380/R$ 570 ou 20% da mídia, o que for maior; ativação única de R$ 490 por plataforma. Estrutura aprovada para orientar implementação futura, sem migração automática de contratos ou comprovação de homologação.
 
-O guia distingue a **estrutura aprovada** da **recomendação nova de revisão de desempenho sem consumo de pedidos**, ainda sem aceite específico. Produção, novos canais e demais condições expressamente abertas preservam suas pendências. As seções e documentos anteriores devem ser lidos com suas datas.
+A estrutura dos pacotes e a revisão de desempenho sem consumo de pedidos foram aceitas para orientar o Work. O [repertório de solicitações e oportunidades](docs/performance-ai/solicitacoes/README.md) reúne 120 cenários, 14 categorias e o fluxo de evolução da base. A [aba Oportunidades](docs/performance-ai/solicitacoes/OPORTUNIDADES.md) permite ao cliente revisar propostas e aprovar itens com seus impactos explícitos. São especificações documentais; não comprovam implantação. Produção, novos canais e demais condições expressamente abertas preservam suas pendências. As seções e documentos anteriores devem ser lidas com suas datas.
 
 ## Documentação
 

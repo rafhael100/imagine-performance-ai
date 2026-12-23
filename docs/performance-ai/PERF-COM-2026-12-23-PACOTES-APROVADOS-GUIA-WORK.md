@@ -8,7 +8,7 @@
 
 **Aprovado para orientar a implementação:** pacotes Básico, Ampliado e Avançado para Meta e Google, os cinco limites e pisos da tabela abaixo, cálculo por plataforma, ativação única por plataforma, apresentação clara dos excedentes e exemplos didáticos específicos de Google e Meta.
 
-**Recomendação nova, sem aceite específico:** tratamento detalhado de revisão de desempenho e estratégia descrito na seção 6. A gestão já previa otimizações ordinárias e correções sem consumo da franquia; a nova seção explicita o caso do cliente que reclama de resultados.
+**Revisão de desempenho aceita para documentação funcional:** após a recomendação de zero pedidos para diagnóstico e otimização da operação atual, o titular respondeu “ok” e solicitou o repertório evolutivo de casos em 23/12/2026. A seção 6 e o novo repertório explicitam esse tratamento, mantendo contratos e permissões aplicáveis.
 
 **Ainda em avaliação:** preços e parâmetros da produção de artes/vídeos; franquias técnicas dos novos canais; mínimos de mídia; vigência e proporcionalidade de migrações; mês parcial, suspensão, cancelamento, reativação, vencimento, contestação e eventual acúmulo de franquias. Não preencher essas decisões por padrão silencioso.
 
@@ -96,7 +96,7 @@ Referência visual: [demonstração privada de pacotes e canais](https://imagine
 
 Na apresentação, manter os três pacotes visíveis, a calculadora separando mídia/gestão/produção/ativação e os botões “Ver no Google” e “Ver na Meta”. Exemplo Meta: duas campanhas, quatro conjuntos, oito anúncios e duas ofertas; Google Pesquisa: estrutura temática equivalente e anúncio de texto. A troca do exemplo didático não deve alterar a contratação.
 
-## 6. Revisão de desempenho — política recomendada, ainda sem aceite específico
+## 6. Revisão de desempenho — regra aceita para orientar o Work
 
 ### Regra central
 
@@ -173,7 +173,7 @@ Estas são orientações de desenho para implementação futura, não evidência
 9. Dados ausentes não são apurados como zero.
 10. LinkedIn/ChatGPT e preços de produção pendentes não são liberados como oferta homologada.
 
-### Política recomendada de revisão, quando aprovada
+### Revisão de desempenho — critérios da regra aceita
 
 11. Pedido de análise de resultados registra consumo zero.
 12. Revisão das duas plataformas registra zero em ambas.
@@ -188,6 +188,16 @@ Estas são orientações de desenho para implementação futura, não evidência
 
 ## 9. Encaminhamento
 
-Este guia é a referência de escopo para o Work preparar a implementação e os critérios de verificação. A prioridade é o catálogo aprovado, a visualização da capacidade e o registro claro de decisões; a política detalhada de revisões mantém o estado de recomendação até aceite específico.
+Este guia é a referência de escopo para o Work preparar a implementação e os critérios de verificação. A prioridade é o catálogo aprovado, a visualização da capacidade e o registro claro de decisões; a revisão de desempenho sem consumo foi aceita no pedido subsequente de criação do repertório. Extensões operacionais novas e condições expressamente pendentes mantêm seus estados próprios.
 
 A publicação deste arquivo é documental. Não representa implantação em Dev/produção, execução de campanhas ou migração de clientes. Decisões antigas do repositório devem ser lidas com suas datas; a aprovação funcional atual não comprova homologação técnica.
+
+## 10. Repertório evolutivo e Central de Oportunidades — 23/12/2026
+
+O titular solicitou um repositório de tipos de solicitação, enquadramento e evolução por novos casos, e acrescentou a aba Oportunidades para revisar e aprovar sugestões dos agentes.
+
+Consultar o [repertório de solicitações](solicitacoes/README.md): 120 cenários fictícios, 14 categorias, 18 regras, 20 cenários de oportunidades e 40 situações de homologação futura. O JSON é a fonte canônica; a matriz Markdown facilita a leitura.
+
+A [Central de Oportunidades](solicitacoes/OPORTUNIDADES.md) detalha evidência, hipótese, impacto em gestão/mídia/produção/capacidade, aceites por item e versão, recusas, adiamento e acompanhamento. O aceite de uma otimização não a converte em pedido comercial. Dados insuficientes ou regras ausentes geram pendência, sem consumo realizado.
+
+A [evolução da base](solicitacoes/EVOLUCAO-DA-BASE.md) permite verificar variantes equivalentes de regras existentes. Preços, direitos, limites e permissões novos precisam de decisão comercial pelo titular. Casos reais ficam privados por cliente; o GitHub contém somente exemplos genéricos. Não há comprovação de implantação do classificador ou da aba nesta entrega.
